@@ -2,7 +2,7 @@
   {
     "path": "/yangheng95/PyABSA",
     "title": "Overview",
-    "count": 69,
+    "count": 71,
     "uniques": 52
   },
   {
@@ -20,12 +20,12 @@
   {
     "path": "/yangheng95/PyABSA/tree/v2/pyabsa",
     "title": "/tree/v2/pyabsa",
-    "count": 6,
-    "uniques": 2
+    "count": 7,
+    "uniques": 3
   },
   {
-    "path": "/yangheng95/PyABSA/blob/v2/README.MD",
-    "title": "/blob/v2/README.MD",
+    "path": "/yangheng95/PyABSA/discussions/categories/ideas",
+    "title": "/discussions/categories/ideas",
     "count": 4,
     "uniques": 4
   },
@@ -42,8 +42,8 @@
     "uniques": 4
   },
   {
-    "path": "/yangheng95/PyABSA/discussions",
-    "title": "/discussions",
+    "path": "/yangheng95/PyABSA/blob/v2/README.MD",
+    "title": "/blob/v2/README.MD",
     "count": 3,
     "uniques": 3
   },
