@@ -1,18 +1,18 @@
 [
   {
     "referrer": "github.com",
-    "count": 20,
-    "uniques": 13
-  },
-  {
-    "referrer": "Google",
-    "count": 15,
+    "count": 19,
     "uniques": 12
   },
   {
+    "referrer": "Google",
+    "count": 14,
+    "uniques": 11
+  },
+  {
     "referrer": "Bing",
-    "count": 3,
-    "uniques": 2
+    "count": 4,
+    "uniques": 3
   },
   {
     "referrer": "dl.acm.org",
