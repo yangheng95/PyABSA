@@ -1,28 +1,23 @@
 [
   {
     "referrer": "github.com",
-    "count": 18,
-    "uniques": 11
+    "count": 17,
+    "uniques": 10
   },
   {
     "referrer": "Google",
-    "count": 14,
-    "uniques": 11
+    "count": 15,
+    "uniques": 12
   },
   {
-    "referrer": "Bing",
+    "referrer": "huggingface.co",
     "count": 4,
     "uniques": 3
   },
   {
-    "referrer": "huggingface.co",
-    "count": 2,
+    "referrer": "Bing",
+    "count": 3,
     "uniques": 2
-  },
-  {
-    "referrer": "dl.acm.org",
-    "count": 1,
-    "uniques": 1
   },
   {
     "referrer": "reddit.com",
