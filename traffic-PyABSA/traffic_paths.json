@@ -2,19 +2,19 @@
   {
     "path": "/yangheng95/PyABSA",
     "title": "Overview",
-    "count": 73,
-    "uniques": 52
+    "count": 69,
+    "uniques": 49
   },
   {
     "path": "/yangheng95/PyABSA/pulls",
     "title": "/pulls",
-    "count": 14,
-    "uniques": 13
+    "count": 16,
+    "uniques": 15
   },
   {
     "path": "/yangheng95/pyabsa",
     "title": "Overview",
-    "count": 13,
+    "count": 12,
     "uniques": 11
   },
   {
@@ -26,20 +26,20 @@
   {
     "path": "/yangheng95/PyABSA/discussions/categories/general",
     "title": "/discussions/categories/general",
-    "count": 8,
-    "uniques": 8
-  },
-  {
-    "path": "/yangheng95/PyABSA/tree/v2/pyabsa",
-    "title": "/tree/v2/pyabsa",
-    "count": 7,
-    "uniques": 3
+    "count": 6,
+    "uniques": 6
   },
   {
     "path": "/yangheng95/PyABSA/discussions/categories/ideas",
     "title": "/discussions/categories/ideas",
     "count": 6,
     "uniques": 6
+  },
+  {
+    "path": "/yangheng95/PyABSA/tree/v2/pyabsa",
+    "title": "/tree/v2/pyabsa",
+    "count": 6,
+    "uniques": 3
   },
   {
     "path": "/yangheng95/PyABSA/discussions/categories/q",
@@ -54,8 +54,8 @@
     "uniques": 4
   },
   {
-    "path": "/yangheng95/PyABSA/tree/v2/docs",
-    "title": "/tree/v2/docs",
+    "path": "/yangheng95/PyABSA/discussions",
+    "title": "/discussions",
     "count": 4,
     "uniques": 4
   }
