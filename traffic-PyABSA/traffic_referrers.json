@@ -6,8 +6,8 @@
   },
   {
     "referrer": "Google",
-    "count": 7,
-    "uniques": 7
+    "count": 8,
+    "uniques": 8
   },
   {
     "referrer": "huggingface.co",
@@ -20,12 +20,17 @@
     "uniques": 3
   },
   {
-    "referrer": "reddit.com",
+    "referrer": "search.brave.com",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "referrer": "pyabsa.readthedocs.io",
     "count": 1,
     "uniques": 1
   },
   {
-    "referrer": "search.brave.com",
+    "referrer": "reddit.com",
     "count": 1,
     "uniques": 1
   },
