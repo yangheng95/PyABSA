@@ -10,17 +10,22 @@
     "uniques": 5
   },
   {
-    "referrer": "huggingface.co",
-    "count": 5,
-    "uniques": 3
-  },
-  {
     "referrer": "search.brave.com",
     "count": 4,
     "uniques": 3
   },
   {
+    "referrer": "huggingface.co",
+    "count": 3,
+    "uniques": 2
+  },
+  {
     "referrer": "Bing",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "referrer": "ida.bytedance.net",
     "count": 1,
     "uniques": 1
   },
