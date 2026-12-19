@@ -6,8 +6,8 @@
   },
   {
     "referrer": "github.com",
-    "count": 9,
-    "uniques": 5
+    "count": 6,
+    "uniques": 3
   },
   {
     "referrer": "search.brave.com",
@@ -15,7 +15,7 @@
     "uniques": 3
   },
   {
-    "referrer": "huggingface.co",
+    "referrer": "pyabsa.readthedocs.io",
     "count": 3,
     "uniques": 2
   },
@@ -25,12 +25,17 @@
     "uniques": 1
   },
   {
+    "referrer": "huggingface.co",
+    "count": 1,
+    "uniques": 1
+  },
+  {
     "referrer": "ida.bytedance.net",
     "count": 1,
     "uniques": 1
   },
   {
-    "referrer": "pyabsa.readthedocs.io",
+    "referrer": "link.springer.com",
     "count": 1,
     "uniques": 1
   }
