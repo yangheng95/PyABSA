@@ -1,8 +1,8 @@
 [
   {
     "referrer": "Google",
-    "count": 8,
-    "uniques": 6
+    "count": 9,
+    "uniques": 7
   },
   {
     "referrer": "github.com",
@@ -11,7 +11,7 @@
   },
   {
     "referrer": "search.brave.com",
-    "count": 5,
+    "count": 6,
     "uniques": 3
   },
   {
