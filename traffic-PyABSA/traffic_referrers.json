@@ -5,14 +5,14 @@
     "uniques": 8
   },
   {
-    "referrer": "search.brave.com",
+    "referrer": "github.com",
     "count": 7,
-    "uniques": 3
+    "uniques": 5
   },
   {
-    "referrer": "github.com",
+    "referrer": "search.brave.com",
     "count": 6,
-    "uniques": 4
+    "uniques": 2
   },
   {
     "referrer": "pyabsa.readthedocs.io",
@@ -22,6 +22,11 @@
   {
     "referrer": "Bing",
     "count": 2,
+    "uniques": 1
+  },
+  {
+    "referrer": "chatgpt.com",
+    "count": 1,
     "uniques": 1
   },
   {
