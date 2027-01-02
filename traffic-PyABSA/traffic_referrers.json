@@ -10,11 +10,6 @@
     "uniques": 7
   },
   {
-    "referrer": "pyabsa.readthedocs.io",
-    "count": 3,
-    "uniques": 1
-  },
-  {
     "referrer": "search.brave.com",
     "count": 3,
     "uniques": 1
@@ -30,7 +25,7 @@
     "uniques": 1
   },
   {
-    "referrer": "link.springer.com",
+    "referrer": "pyabsa.readthedocs.io",
     "count": 1,
     "uniques": 1
   }
